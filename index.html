@@ -1,0 +1,242 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convocação Confidencial</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:
+        radial-gradient(circle at center, #191919 0%, #0a0a0a 100%);
+    color:#d8d1c3;
+    font-family:'Cormorant Garamond', serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.document{
+    width:900px;
+    max-width:100%;
+    background:#111;
+    border:1px solid #3d3d3d;
+    padding:60px;
+    box-shadow:
+        0 0 40px rgba(255,255,255,0.05),
+        inset 0 0 80px rgba(255,255,255,0.02);
+    position:relative;
+}
+
+.document::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(255,255,255,0.01) 3px
+    );
+    pointer-events:none;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.header h1{
+    font-size:42px;
+    letter-spacing:8px;
+    font-weight:400;
+}
+
+.header p{
+    color:#9a958b;
+    margin-top:10px;
+    letter-spacing:2px;
+}
+
+.line{
+    height:1px;
+    background:#444;
+    margin:30px 0;
+}
+
+.content p{
+    margin-bottom:25px;
+    font-size:22px;
+    line-height:1.8;
+}
+
+.content ul{
+    margin-left:40px;
+    margin-bottom:30px;
+}
+
+.content li{
+    margin:12px 0;
+    font-size:21px;
+}
+
+.corruption{
+    margin-top:60px;
+    color:#9d9d9d;
+}
+
+.corruption p{
+    margin:14px 0;
+    font-size:19px;
+}
+
+.glitch{
+    opacity:0.75;
+    animation:flicker 4s infinite;
+}
+
+.glitch:nth-child(odd){
+    animation-delay:1s;
+}
+
+@keyframes flicker{
+    0%{opacity:0.75;}
+    5%{opacity:0.2;}
+    8%{opacity:0.75;}
+    13%{opacity:0.4;}
+    15%{opacity:0.75;}
+    100%{opacity:0.75;}
+}
+
+.faded{
+    opacity:0.45;
+}
+
+.broken{
+    letter-spacing:4px;
+    opacity:0.25;
+}
+
+.end{
+    margin-top:30px;
+    font-size:16px;
+    opacity:0.15;
+    font-family:monospace;
+}
+</style>
+</head>
+
+<body>
+
+<div class="document">
+
+<div class="header">
+<h1>CONVOCAÇÃO</h1>
+<p>DOCUMENTO RESTRITO</p>
+</div>
+
+<div class="line"></div>
+
+<div class="content">
+
+<p>
+Sua presença é requisitada para uma reunião extraordinária a ser realizada em
+<strong>Zurique, Suíça</strong>.
+</p>
+
+<p>
+Os acontecimentos observados ao longo dos últimos anos exigem uma revisão
+imediata dos protocolos atualmente em vigor.
+</p>
+
+<p>
+Durante o encontro serão discutidos:
+</p>
+
+<ul>
+<li>Incidentes registrados após 1947.</li>
+<li>Novas anomalias classificadas.</li>
+<li>Protocolos de contenção e resposta.</li>
+<li>Diretrizes para operações futuras.</li>
+</ul>
+
+<p>
+A localização exata será fornecida apenas aos participantes autorizados.
+</p>
+
+<p>
+Solicita-se absoluto sigilo.
+</p>
+
+</div>
+
+<div class="line"></div>
+
+<div class="corruption">
+
+<p>Fim da transmissão.</p>
+
+<p class="glitch">Fim da transmissão.</p>
+
+<p class="glitch">Erro de sincronização detectado.</p>
+
+<p class="faded">Ignorar.</p>
+
+<p class="glitch">Alguns participantes já chegaram.</p>
+
+<p class="faded">Alguns participantes ainda estão a caminho.</p>
+
+<p class="glitch">Alguns participantes nunca partiram.</p>
+
+<br>
+
+<p class="faded">Os registros permanecem incompletos.</p>
+
+<p class="glitch">Os registros permanecem observados.</p>
+
+<p class="faded">Os observadores permanecem invisíveis.</p>
+
+<br>
+
+<p class="glitch">Zurique aguarda.</p>
+
+<p class="faded">Os corredores aguardam.</p>
+
+<p class="glitch">Os espelhos aguardam.</p>
+
+<p class="faded">Os espelhos lembram.</p>
+
+<br>
+
+<p class="glitch">
+Caso escute seu nome antes de ser chamado,
+não responda.
+</p>
+
+<p class="broken">
+D O C U M E N T O &nbsp; E N C E R R A D O
+</p>
+
+<div class="end">
+████ ████ ████ ████ ████ ████ ████ ████
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
+```
